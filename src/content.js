@@ -35,6 +35,7 @@ export const projects = [
     ],
     tech: ["Python", "Django", "SQL", "HTML", "CSS"],
     status: "Built for the 2027 academic year",
+    live: { text: "Visit site", url: "https://sdu.edu.bd" },
     note: "The source code is private.",
     images: [
       { src: "samadia.webp", w: 1200, h: 533, alt: "English homepage of the Samadia Darul Ulum Secondary School website" },
