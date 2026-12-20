@@ -30,14 +30,19 @@ h1 span + span { background: var(--grad) 0 0 / 260% 100%; background-clip: text;
 .f3 { width: 56%; left: -24%; bottom: 5%; --d: 30px; rotate: 3deg; animation-delay: -4s; }
 @keyframes bob { from { transform: translateY(-7px); } to { transform: translateY(9px); } }
 
-#hero-contacts { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); border-radius: 24px; background: var(--glass); backdrop-filter: blur(14px); animation: up .9s .5s var(--ease) backwards; }
+#hero-contacts { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(6, 1fr); border: 1px solid var(--line); border-radius: 24px; background: var(--glass); backdrop-filter: blur(14px); animation: up .9s .5s var(--ease) backwards; }
 #hero-contacts li + li { border-left: 1px solid var(--line); }
-#hero-contacts a { display: grid; justify-items: center; padding: 15px 10px 14px; text-align: center; text-decoration: none; line-height: 1.35; border-radius: 22px; }
+#hero-contacts a { display: grid; justify-items: center; padding: 15px 4px 14px; text-align: center; text-decoration: none; line-height: 1.35; border-radius: 22px; }
 #hero-contacts .orb { width: 44px; height: 44px; border-radius: 14px; margin-bottom: 8px; transition: transform .4s var(--ease); }
 #hero-contacts a:hover .orb { transform: translateY(-4px) rotate(-6deg); }
 #hero-contacts .value { color: var(--soft); font-size: 15px; overflow-wrap: anywhere; }
 #hero-contacts a:hover .value { color: var(--text); }
 
+@media (min-width: 601px) and (max-width: 1180px) {
+  #hero-contacts { grid-template-columns: repeat(3, 1fr); }
+  #hero-contacts li:nth-child(4) { border-left: 0; }
+  #hero-contacts li:nth-child(n + 4) { border-top: 1px solid var(--line); }
+}
 @media (max-width: 860px) {
   .hero { padding-top: 88px; }
   .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 30px; }

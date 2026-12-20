@@ -5,7 +5,9 @@ export const contact = [
   { icon: "mail", label: "Email", text: "abrarhisham2004@gmail.com", url: "mailto:abrarhisham2004@gmail.com" },
   { icon: "phone", label: "Phone", text: "+880 1944-886799", url: "tel:+8801944886799" },
   { icon: "linkedin", label: "LinkedIn", text: "Abrar Hisham", url: "https://www.linkedin.com/in/abrar-hisham-410253409/" },
-  { icon: "github", label: "GitHub", text: "Hisham-2004", url: "https://github.com/Hisham-2004" }
+  { icon: "github", label: "GitHub", text: "Hisham-2004", url: "https://github.com/Hisham-2004" },
+  { icon: "facebook", label: "Facebook", text: "Abrar Hisham", url: "https://www.facebook.com/share/16ZkWW92kR1/" },
+  { icon: "instagram", label: "Instagram", text: "abrar_hisham_04", url: "https://www.instagram.com/abrar_hisham_04" }
 ];
 
 export const categories = ["Web applications", "Games", "Software", "Academic projects"];
@@ -177,7 +179,7 @@ export const projects = [
 
 // Newest first.
 export const timeline = [
-  { icon: "cap", when: "Now, graduating 2028", what: "BSc in Computer Science and Engineering", where: "University of Asia Pacific, Dhaka", detail: "Current CGPA 3.80" },
+  { icon: "cap", when: "Now, graduating 2028", what: "BSc in Computer Science and Engineering", where: "University of Asia Pacific, Dhaka", detail: "Current CGPA 3.73" },
   { icon: "award", when: "Spring 2025", what: "Dean’s Award for Academic Excellence", where: "University of Asia Pacific" },
   { icon: "award", when: "Fall 2024", what: "Dean’s Award for Academic Excellence", where: "University of Asia Pacific" },
   { icon: "case", when: "March 2020 to June 2023", what: "IT Officer", where: "Lazz Pharma, Keraniganj", detail: "IT support in a professional workplace" },
