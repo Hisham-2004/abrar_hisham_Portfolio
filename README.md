@@ -9,6 +9,7 @@ Live at https://hisham-2004.github.io/abrar_hisham_Portfolio/
 | Projects, timeline, skills, contacts | `src/content.js` |
 | Introduction and About text | `index.html` |
 | Images | `public/images/` |
+| Portrait | `public/images/portrait.webp` (cropped from `profile.jpeg`) |
 | CV | `public/cv/abrar-hisham-cv.pdf` |
 | Colours and fonts | top of `src/css/base.css` |
 
