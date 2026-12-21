@@ -15,6 +15,35 @@ export const categories = ["Web applications", "Games", "Software", "Academic pr
 // `featured: true` gives a project a large card. Images go in public/images/.
 export const projects = [
   {
+    id: "life-os",
+    title: "LIFE OS",
+    featured: true,
+    tone: "#22d3ee",
+    in: ["Web applications", "Software"],
+    summary: "A personal life operating system with ARIA, an AI assistant that plans my day and acts on my real data, in English and Bangla.",
+    purpose: "One place for tasks, classes, projects, goals, habits and notes, so I can open it every morning and know what matters today.",
+    features: [
+      "Tasks, calendar, study center, projects, goals, habits, notes and journal",
+      "ARIA chat that creates and organizes tasks, study plans and reminders",
+      "Agent Mode: give a big goal, approve the plan, and it tracks progress daily",
+      "Android app and installable web app that connect to the same data"
+    ],
+    highlights: [
+      "Deletions, emails and calendar changes wait for my approval",
+      "Every ARIA action is logged and can be undone with one click",
+      "Calendar spots clashes and suggests free time slots",
+      "Tested end to end in the browser, with automatic Android builds on GitHub"
+    ],
+    tech: ["Python", "Django", "React", "TypeScript", "Tailwind CSS", "Capacitor", "Claude API", "SQL"],
+    status: "In daily use",
+    note: "The source code is private.",
+    images: [
+      { src: "life-os.webp", w: 1200, h: 675, alt: "LIFE OS home screen with today's schedule, upcoming deadlines and habits" },
+      { src: "life-os-aria.webp", w: 1200, h: 675, alt: "ARIA asking for approval before deleting a task" },
+      { src: "life-os-mobile.webp", w: 1200, h: 675, alt: "LIFE OS on a phone: home screen and grouped task list" }
+    ]
+  },
+  {
     id: "samadia",
     title: "Samadia School Management",
     featured: true,
@@ -189,10 +218,10 @@ export const timeline = [
 
 // Pressing a skill shows which projects above use it.
 export const skills = [
-  { icon: "code", title: "Programming languages", items: ["C", "C++", "Java", "Python", "JavaScript", "SQL"] },
+  { icon: "code", title: "Programming languages", items: ["C", "C++", "Java", "Python", "JavaScript", "TypeScript", "SQL"] },
   { icon: "globe", title: "Web development", items: ["HTML", "CSS", "Django", "React", "Vite", "Tailwind CSS"] },
-  { icon: "box", title: "Software development", items: ["WordPress", "WooCommerce", "JavaFX"] },
+  { icon: "box", title: "Software development", items: ["WordPress", "WooCommerce", "JavaFX", "Capacitor"] },
   { icon: "game", title: "Graphics and games", items: ["Three.js", "GSAP"] },
-  { icon: "tool", title: "Tools", items: ["Git", "GitHub", "Supabase", "SQLite"] },
-  { icon: "chip", title: "Computer science", items: ["Object-oriented programming", "Databases", "Authentication", "Cyber security basics"] }
+  { icon: "tool", title: "Tools", items: ["Git", "GitHub", "Supabase", "SQLite", "Claude API"] },
+  { icon: "chip", title: "Computer science", items: ["Object-oriented programming", "Databases", "Authentication", "Cyber security basics", "AI agents and tool calling"] }
 ];
