@@ -4,7 +4,8 @@ import { $, $$, calm, h, icon, imageUrl, link } from "./dom.js";
 const picture = (image, eager) => h("img", {
   src: imageUrl(image.src), width: image.w, height: image.h, alt: image.alt, loading: eager ? "eager" : "lazy", decoding: "async"
 });
-const tags = (project) => h("ul", { class: "tags", "aria-label": "Built with" }, project.tech.map((name, i) => h("li", { "--i": i }, name)));
+const stats = (project) => project.stats && h("dl", { class: "stats" }, project.stats.map(([value, label]) => h("div", {}, h("dt", {}, value), h("dd", {}, label))));
+const tags = (project) => project.tech.length > 0 && h("ul", { class: "tags", "aria-label": "Built with" }, project.tech.map((name, i) => h("li", { "--i": i }, name)));
 
 function card(project) {
   const open = h("button", { class: "shot", type: "button", "data-open": project.id, "aria-label": `View details of ${project.title}` },
@@ -12,9 +13,10 @@ function card(project) {
   return h("article", { class: `project ${project.featured ? "big" : "small"}`, "data-id": project.id, "data-reveal": true, "data-light": true, "--tone": project.tone },
     h("div", { class: "stage", "data-tilt": project.featured }, open),
     h("div", { class: "info" },
-      h("p", { class: "status" }, project.status),
+      h("p", { class: `status${project.status === "Live" ? " live" : ""}` }, project.status),
       h("h3", {}, project.title),
       h("p", {}, project.summary),
+      project.featured && stats(project),
       tags(project),
       h("div", { class: "actions" },
         project.live && link(project.live.url, { class: "btn main" }, project.live.text, icon("out")),
@@ -65,14 +67,14 @@ export function initDetails() {
     body.replaceChildren(
       h("div", { class: "case-media" }, main), thumbs || "",
       h("div", { class: "case-head" },
-        h("div", {}, h("p", { class: "status" }, project.status), h("h2", { id: "details-title", tabindex: "-1" }, project.title), h("p", { class: "case-lead" }, project.summary)),
+        h("div", {}, h("p", { class: "status" }, project.status), h("h2", { id: "details-title", tabindex: "-1" }, project.title), h("p", { class: "case-lead" }, project.summary), stats(project)),
         h("div", { class: "actions" },
           project.live && link(project.live.url, { class: "btn main" }, project.live.text, icon("out")),
           project.source && link(project.source, { class: "btn" }, icon("github"), "Source code"),
           project.note && h("p", { class: "soft" }, project.note))),
       h("div", { class: "case-grid" },
         h("section", {}, h("h3", {}, "Purpose"), h("p", {}, project.purpose)),
-        h("section", {}, h("h3", {}, "Built with"), tags(project)),
+        project.tech.length > 0 && h("section", {}, h("h3", {}, "Built with"), tags(project)),
         list("What it does", project.features), list("Worth knowing", project.highlights) || ""),
       h("nav", { class: "case-nav", "aria-label": "Other projects" },
         h("button", { type: "button", class: "btn", "data-open": step(-1).id }, `Previous: ${step(-1).title}`),

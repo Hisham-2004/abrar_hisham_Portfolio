@@ -12,37 +12,8 @@ export const contact = [
 
 export const categories = ["Web applications", "Games", "Software", "Academic projects"];
 
-// `featured: true` gives a project a large card. Images go in public/images/.
+// `featured: true` gives a project a large card. `stats` are the three big numbers on it. Images go in public/images/.
 export const projects = [
-  {
-    id: "life-os",
-    title: "LIFE OS",
-    featured: true,
-    tone: "#22d3ee",
-    in: ["Web applications", "Software"],
-    summary: "A personal life operating system with ARIA, an AI assistant that plans my day and acts on my real data, in English and Bangla.",
-    purpose: "One place for tasks, classes, projects, goals, habits and notes, so I can open it every morning and know what matters today.",
-    features: [
-      "Tasks, calendar, study center, projects, goals, habits, notes and journal",
-      "ARIA chat that creates and organizes tasks, study plans and reminders",
-      "Agent Mode: give a big goal, approve the plan, and it tracks progress daily",
-      "Android app and installable web app that connect to the same data"
-    ],
-    highlights: [
-      "Deletions, emails and calendar changes wait for my approval",
-      "Every ARIA action is logged and can be undone with one click",
-      "Calendar spots clashes and suggests free time slots",
-      "Tested end to end in the browser, with automatic Android builds on GitHub"
-    ],
-    tech: ["Python", "Django", "React", "TypeScript", "Tailwind CSS", "Capacitor", "Claude API", "SQL"],
-    status: "In daily use",
-    note: "The source code is private.",
-    images: [
-      { src: "life-os.webp", w: 1200, h: 675, alt: "LIFE OS home screen with today's schedule, upcoming deadlines and habits" },
-      { src: "life-os-aria.webp", w: 1200, h: 675, alt: "ARIA asking for approval before deleting a task" },
-      { src: "life-os-mobile.webp", w: 1200, h: 675, alt: "LIFE OS on a phone: home screen and grouped task list" }
-    ]
-  },
   {
     id: "samadia",
     title: "Samadia School Management",
@@ -50,25 +21,59 @@ export const projects = [
     tone: "#1fa37a",
     in: ["Web applications"],
     summary: "A school portal and public website for Samadia Darul Ulum Secondary School in Barisal, in English and Bangla.",
-    purpose: "It brings admissions, exams, results and school news into one place that staff can edit themselves.",
+    purpose: "The school kept every record by hand in register books. This brings admissions, exams, results and school news into one system that staff run themselves.",
     features: [
       "Admissions, student profiles and class promotion",
       "Marks entry, GPA calculation and report cards",
       "Admit cards, seat plans and ID cards as PDFs",
-      "Separate access for admins, office staff and teachers"
+      "Separate access for admins, office staff and teachers",
+      "News, notices, results and events that staff publish themselves"
     ],
     highlights: [
       "Every page switches between English and Bangla",
       "Bangla text prints correctly in PDFs, including joined letters",
-      "Student data is kept out of the code repository, with an automatic check"
+      "Student data is kept out of the code repository, with an automatic check",
+      "Deployed on a self-managed server, installable on phones, with teacher training included"
     ],
     tech: ["Python", "Django", "SQL", "HTML", "CSS"],
-    status: "Built for the 2027 academic year",
-    live: { text: "Visit site", url: "https://sdu.edu.bd" },
-    note: "The source code is private.",
+    status: "Live",
+    stats: [["350", "students"], ["50", "staff accounts"], ["2", "languages: English and Bangla"]],
+    live: { text: "Visit live site", url: "https://hgg3ueakp1nsysot89ojpj4x.139.99.101.222.sslip.io/" },
+    note: "Moving to sdu.edu.bd soon. The source code is private.",
     images: [
-      { src: "samadia.webp", w: 1200, h: 533, alt: "English homepage of the Samadia Darul Ulum Secondary School website" },
+      { src: "samadia.webp", w: 1200, h: 533, alt: "Live homepage of the Samadia Darul Ulum Secondary School website" },
       { src: "samadia-bangla.webp", w: 1200, h: 533, alt: "The same homepage in Bangla" }
+    ]
+  },
+  {
+    id: "life-os",
+    title: "LIFE OS",
+    featured: true,
+    tone: "#22d3ee",
+    in: ["Web applications", "Software"],
+    summary: "A personal life operating system with Raichu, an AI assistant that plans my day and acts on my real data, in English and Bangla.",
+    purpose: "One place for tasks, classes, projects, goals, habits and notes, so I can open it every morning and know what matters today.",
+    features: [
+      "Tasks, calendar, study center, projects, goals, habits, notes and journal",
+      "Raichu chat that creates and organizes tasks, study plans and reminders",
+      "Agent Mode: give a big goal, approve the plan, and it tracks progress daily",
+      "Android app and installable web app that share the same data"
+    ],
+    highlights: [
+      "Deletions, emails and calendar changes wait for my approval",
+      "Every Raichu action is logged and can be undone with one click",
+      "Calendar spots clashes and suggests free time slots",
+      "Tested end to end in the browser, with automatic Android builds on GitHub"
+    ],
+    tech: ["Python", "Django", "React", "TypeScript", "Tailwind CSS", "Capacitor", "Claude or Gemini API", "SQL"],
+    status: "In daily use",
+    stats: [["Daily", "used every day"], ["8", "connected modules"], ["2", "apps: Android and web"]],
+    source: "https://github.com/Hisham-2004/life-os",
+    images: [
+      { src: "life-os.webp", w: 1200, h: 675, alt: "LIFE OS home screen with today's schedule, upcoming deadlines, habits and a Raichu prompt" },
+      { src: "life-os-study.webp", w: 1200, h: 675, alt: "Study Center with subjects, weekly study time and assignments" },
+      { src: "life-os-insights.webp", w: 1200, h: 675, alt: "Analytics with daily productivity score and study time charts" },
+      { src: "life-os-mobile.webp", w: 1200, h: 675, alt: "LIFE OS on a phone: home screen and task list" }
     ]
   },
   {
@@ -91,6 +96,7 @@ export const projects = [
     ],
     tech: ["Python", "Django", "SQLite", "HTML", "CSS"],
     status: "Academic project",
+    stats: [["UAP", "verified student emails"], ["3", "kinds of resources"], ["OTP", "sign-up and reset"]],
     source: "https://github.com/rozariorussell888-sudo/FINAL_PROJECT",
     images: [
       { src: "resource-loop.webp", w: 1200, h: 525, alt: "Resource Loop library page with search and filters for category, course and availability" },
@@ -118,6 +124,7 @@ export const projects = [
     ],
     tech: ["JavaScript", "Three.js", "HTML", "CSS"],
     status: "Playable now",
+    stats: [["3D", "open world"], ["12", "story missions"], ["5", "kinds of vehicles"]],
     live: { text: "Play Dhaka City", url: "https://hisham-2004.github.io/Dhaka-City/" },
     source: "https://github.com/Hisham-2004/Dhaka-City",
     images: [
@@ -147,6 +154,7 @@ export const projects = [
     ],
     tech: ["JavaScript", "HTML", "CSS"],
     status: "Playable now",
+    stats: [["6", "stages with bosses"], ["5", "fighters"], ["2", "players together"]],
     live: { text: "Play Fins & Fangs", url: "https://hisham-2004.github.io/Cadilucs_and_Abrar/" },
     source: "https://github.com/Hisham-2004/Cadilucs_and_Abrar",
     images: [
@@ -154,6 +162,18 @@ export const projects = [
       { src: "fins-and-fangs-fighters.webp", w: 1200, h: 675, alt: "Fighter selection with five Dino Rangers" },
       { src: "fins-and-fangs-title.webp", w: 1200, h: 675, alt: "Fins and Fangs title screen" }
     ]
+  },
+  {
+    id: "little-universe",
+    title: "Little Universe",
+    tone: "#f59e0b",
+    in: ["Web applications"],
+    summary: "A multi-vendor online marketplace for Bangladesh, where many sellers run their own shops in one store.",
+    purpose: "A larger e-commerce project, now in planning.",
+    features: ["Many sellers, each with their own shop", "One store for shoppers across Bangladesh"],
+    tech: [],
+    status: "In planning",
+    images: [{ src: "art-market.svg", w: 800, h: 450, alt: "", art: true }]
   },
   {
     id: "businessassi",
